@@ -63,4 +63,4 @@ the following package is optional
     conda install -c anaconda ipywidgets 
 </kbd>
 
-* **Step 3:** Open the Anaconda navigator, click the play icon and then select open terminal. 
+* **Step 3:** Once done, you can validate the packages by using the following code in your python notebook (please follow the steps 4 from  Setup 1 to create a python notebook: do select python instead of R). Hit run and if packages are imported successfully, you are good to go.
