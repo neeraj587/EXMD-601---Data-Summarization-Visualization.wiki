@@ -48,16 +48,17 @@ Once done, you may expect to see the following screen:
 <kbd>
     conda install -c conda-forge plotnine
 </kbd>
+<br>
 <kbd>
     conda install -c anaconda pandas
 </kbd>
-
+<br>
 <kbd>
     conda install -c anaconda numpy
 </kbd>
-
+<br>
 the following package is optional
-
+<br>
 <kbd>
     conda install -c anaconda ipywidgets 
 </kbd>
