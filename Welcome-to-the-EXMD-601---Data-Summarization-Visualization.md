@@ -1,20 +1,16 @@
 # 1. Steps for setting up R in Jupyter-Notebook
 
-* **Function coverage:** how many of the functions defined have been called.
-* **Statement coverage:** how many of the statements in the program have been executed.
-* **Branches coverage:** how many of the branches of the control structures (if statements for instance) have been executed.
-* **Condition coverage:** how many of the boolean sub-expressions have been t
-
-
-</kbd>
-<br>
-Now we can use the jacoco:report in order to generate readable code coverage reports in several formats, like HTML, CSV, and XML.
-<br>
+* **Step 1:** Create an environment with both Python and R packages. It’ll take a few minutes to create.
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/CodeCoverage.png" height="450">
+  <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/1.png" height="300">
 </kbd>
-<br>
+* **Step 2:** Once done, you can validate the kernel using search bar at the right top of the env.
+* **Step 3:** Select EXMD 601 env and then click on Home icon on the left navigation panel.
+Once done, hit the launch button for jupyter-notebook. It’ll open the notebook in your default browser.
+* **Step 4:** Once the notebook is open, please select the new at the top right corner and then select R as your file.
 
-<kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/McGill-ECSE429-Fall2021/tutorials-public/blob/main/figs/CoverageCounters.png" height="300">
-</kbd>
+This will open a jupyter-notebook editor to write your program. You can validate the kernel at the top right corner of the file.
+* **Step 5:** Please load the ggplot2 library:
+Now you are good to go for your experiments.
+
+
