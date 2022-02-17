@@ -49,7 +49,7 @@ Once done, you may expect to see the following screen:
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/9.png" height="250">
 </kbd>
-<br>
+
 * **Step 2:**  Use the following commands to install the plotnine and ggplot libraries: 
 <kbd>
     conda install -c conda-forge plotnine
