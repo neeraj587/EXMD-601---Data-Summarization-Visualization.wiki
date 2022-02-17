@@ -22,7 +22,7 @@ Once done, hit the launch button for jupyter-notebook. It’ll open the notebook
 
 * **Step 4:** Once the notebook is open, please select the new at the top right corner and then select R as your file.
 <kbd>
-  <img style="opacity: 0.6;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/5.png" height="400">
+  <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/5.png" height="250">
 </kbd>
 
 This will open a jupyter-notebook editor to write your program. You can validate the kernel at the top right corner of the file.
