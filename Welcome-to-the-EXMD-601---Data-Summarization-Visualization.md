@@ -7,7 +7,7 @@
 
 * **Step 2:** Once done, you can validate the kernel using search bar at the right top of the env.
 <kbd>
-  <img style="opacity: 0.6;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/2.png" height="200">
+  <img style="opacity: 0.4;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/2.png" height="100">
 </kbd>
 * **Step 3:** Select EXMD 601 env and then click on Home icon on the left navigation panel.
 Once done, hit the launch button for jupyter-notebook. It’ll open the notebook in your default browser.
