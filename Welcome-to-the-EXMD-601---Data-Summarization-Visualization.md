@@ -35,4 +35,4 @@ This will open a jupyter-notebook editor to write your program. You can validate
 </kbd>
 Now you are good to go for your experiments.
 
-
+# 2. Steps for the students using Python
