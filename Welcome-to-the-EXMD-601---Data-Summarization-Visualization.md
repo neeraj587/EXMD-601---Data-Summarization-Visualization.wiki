@@ -39,4 +39,16 @@ Now you are good to go for your experiments.
 
 plotnine is based on ggplot2. ggplot2 is a data visualization package for the statistical programming language R. ggplot2 is an implementation of grammar of graphics. syntax for plotnine in python and ggplot in R is almost similar. 
 
-* **Step 1:** Create an environment with both Python and R packages. It’ll take a few minutes to create.
+* **Step 1:** Open the Anaconda navigator, click the play icon and then select open terminal. 
+
+Once done, you may expect to see the following screen:
+
+
+* **Step 2:**  Use the following commands to install the plotnine and ggplot libraries: 
+<kbd>
+conda install -c conda-forge plotnine
+</kbd>
+
+
+
+* **Step 3:** Open the Anaconda navigator, click the play icon and then select open terminal. 
