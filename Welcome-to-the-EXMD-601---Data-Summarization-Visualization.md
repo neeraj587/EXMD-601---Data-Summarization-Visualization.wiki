@@ -46,9 +46,20 @@ Once done, you may expect to see the following screen:
 
 * **Step 2:**  Use the following commands to install the plotnine and ggplot libraries: 
 <kbd>
-conda install -c conda-forge plotnine
+    conda install -c conda-forge plotnine
+</kbd>
+<kbd>
+    conda install -c anaconda pandas
 </kbd>
 
+<kbd>
+    conda install -c anaconda numpy
+</kbd>
 
+the following package is optional
+
+<kbd>
+    conda install -c anaconda ipywidgets 
+</kbd>
 
 * **Step 3:** Open the Anaconda navigator, click the play icon and then select open terminal. 
