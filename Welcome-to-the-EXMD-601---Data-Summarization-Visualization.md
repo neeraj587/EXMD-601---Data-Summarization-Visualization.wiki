@@ -1,7 +1,4 @@
-# 1. Introduction
-Code coverage is a metric that can help you understand how much of your source is tested. It's a very useful metric that can help you assess the quality of your test suite, and we will see here how you can get started with your projects.
-<br>
-Code coverage tools will use one or more criteria to determine how your code was exercised or not during the execution of your test suite. The common metrics that you might see mentioned in your coverage reports include:
+# 1. Steps for setting up R in Jupyter-Notebook
 
 * **Function coverage:** how many of the functions defined have been called.
 * **Statement coverage:** how many of the statements in the program have been executed.
