@@ -2,7 +2,7 @@
 
 * **Step 1:** Create an environment with both Python and R packages. It’ll take a few minutes to create.
 <kbd>
-  <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/1.png" height="300">
+  <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/1.png" height="400">
 </kbd>
 * **Step 2:** Once done, you can validate the kernel using search bar at the right top of the env.
 * **Step 3:** Select EXMD 601 env and then click on Home icon on the left navigation panel.
