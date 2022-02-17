@@ -10,7 +10,15 @@
   <img style="opacity: 0.4;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/2.png" height="100">
 </kbd>
 * **Step 3:** Select EXMD 601 env and then click on Home icon on the left navigation panel.
+<kbd>
+  <img style="opacity: 0.6;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/3.png" height="400">
+</kbd>
+
 Once done, hit the launch button for jupyter-notebook. It’ll open the notebook in your default browser.
+<kbd>
+  <img style="opacity: 0.6;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/4.png" height="400">
+</kbd>
+
 * **Step 4:** Once the notebook is open, please select the new at the top right corner and then select R as your file.
 
 This will open a jupyter-notebook editor to write your program. You can validate the kernel at the top right corner of the file.
