@@ -35,4 +35,8 @@ This will open a jupyter-notebook editor to write your program. You can validate
 </kbd>
 Now you are good to go for your experiments.
 
-# 2. Steps for the students using Python
+# 2. Steps for the students using Python (plotnine)
+
+plotnine is based on ggplot2. ggplot2 is a data visualization package for the statistical programming language R. ggplot2 is an implementation of grammar of graphics. syntax for plotnine in python and ggplot in R is almost similar. 
+
+* **Step 1:** Create an environment with both Python and R packages. It’ll take a few minutes to create.
