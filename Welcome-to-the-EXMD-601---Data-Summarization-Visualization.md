@@ -40,9 +40,15 @@ Now you are good to go for your experiments.
 plotnine is based on ggplot2. ggplot2 is a data visualization package for the statistical programming language R. ggplot2 is an implementation of grammar of graphics. syntax for plotnine in python and ggplot in R is almost similar. 
 
 * **Step 1:** Open the Anaconda navigator, click the play icon and then select open terminal. 
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/8.png" height="250">
+</kbd>
 
 Once done, you may expect to see the following screen:
 
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/9.png" height="250">
+</kbd>
 
 * **Step 2:**  Use the following commands to install the plotnine and ggplot libraries: 
 <kbd>
@@ -64,3 +70,6 @@ the following package is optional
 </kbd>
 
 * **Step 3:** Once done, you can validate the packages by using the following code in your python notebook (please follow the steps 4 from  Setup 1 to create a python notebook: do select python instead of R). Hit run and if packages are imported successfully, you are good to go.
+<kbd>
+  <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/10.png" height="250">
+</kbd>
