@@ -49,7 +49,7 @@ Once done, you may expect to see the following screen:
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/9.png" height="250">
 </kbd>
-
+<br>
 * **Step 2:**  Use the following commands to install the plotnine and ggplot libraries: 
 <kbd>
     conda install -c conda-forge plotnine
@@ -68,7 +68,7 @@ the following package is optional
 <kbd>
     conda install -c anaconda ipywidgets 
 </kbd>
-
+<br>
 * **Step 3:** Once done, you can validate the packages by using the following code in your python notebook (please follow the steps 4 from  Setup 1 to create a python notebook: do select python instead of R). Hit run and if packages are imported successfully, you are good to go.
 <kbd>
   <img style="opacity: 0.5;;" src="https://github.com/neeraj587/EXMD-601---Data-Summarization-Visualization/blob/main/data/10.png" height="250">
